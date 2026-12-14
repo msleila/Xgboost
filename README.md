@@ -4,7 +4,7 @@
 >
 > [Texte source original (model.rst)](https://github.com/dmlc/xgboost/blob/master/doc/tutorials/model.rst) · [Licence Apache 2.0 du projet](https://github.com/dmlc/xgboost/blob/master/LICENSE).
 >
-> Modifications : traduction française assistée par IA, mise en forme Markdown pour GitHub et précisions mathématiques signalées en fin de document. Les illustrations proviennent du [dépôt dmlc/web-data](https://github.com/dmlc/web-data). Une copie de la licence Apache 2.0 est fournie dans [LICENSE-XGBoost.txt](LICENSE-XGBoost.txt).
+> Modifications : traduction française assistée par IA, mise en forme Markdown pour GitHub et précisions mathématiques signalées en fin de document. Les illustrations proviennent du [dépôt dmlc/web-data](https://github.com/dmlc/web-data). Une copie de la licence Apache 2.0 est fournie dans [LICENSE](LICENSE).
 
 ## Sommaire
 
