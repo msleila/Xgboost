@@ -72,7 +72,7 @@ Une autre fonction de perte couramment utilisée est la perte logistique (*logis
 L(\theta) = \sum_i \left[y_i\ln(1+e^{-\hat{y}_i}) + (1-y_i)\ln(1+e^{\hat{y}_i})\right]
 ```
 
-Le **terme de régularisation** est celui que l'on oublie généralement d'ajouter. Il contrôle la complexité du modèle, ce qui aide à éviter le surapprentissage (*overfitting*).
+Le **terme de régularisation**  $`\Omega`$ est celui que l'on oublie généralement d'ajouter. Il contrôle la complexité du modèle, ce qui aide à éviter le surapprentissage (*overfitting*).
 
 Cela peut sembler abstrait. Considérons le problème illustré dans la figure suivante. Nous cherchons à ajuster visuellement une fonction en escalier aux points de données situés dans le coin supérieur gauche de l'image. Parmi les trois solutions, laquelle représente le meilleur ajustement ?
 
