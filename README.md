@@ -295,6 +295,6 @@ N'hésitez pas à l'essayer et, plus important encore, à partager vos connaissa
 
 - Documentation officielle XGBoost : [Introduction to Boosted Trees](https://xgboost.readthedocs.io/en/stable/tutorials/model.html).
 - Dépôt source : [dmlc/xgboost — doc/tutorials/model.rst](https://github.com/dmlc/xgboost/blob/master/doc/tutorials/model.rst).
-- Licence du projet original : [Apache License 2.0](https://github.com/dmlc/xgboost/blob/master/LICENSE). Une copie de cette licence accompagne cette traduction dans le fichier [LICENSE-XGBoost.txt](LICENSE-XGBoost.txt).
+- Licence du projet original : [Apache License 2.0](https://github.com/dmlc/xgboost/blob/master/LICENSE). Une copie de cette licence accompagne cette traduction dans le fichier [LICENSE-XGBoost.txt](LICENSE).
 
 Traduction française non officielle ; les modifications par rapport au texte original sont indiquées ci-dessus. Les droits et mentions d'attribution du projet original restent applicables.
